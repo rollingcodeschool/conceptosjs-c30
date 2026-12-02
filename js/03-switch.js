@@ -24,6 +24,7 @@ const opcion = prompt('Ingresa una opción: 1- consultar el saldo; 2- ingresar d
 let saldo = 10000
 
 switch(opcion){
+    case 'saldo':
     case '1':
         alert('Tu saldo actual es $'+saldo)
         break;
