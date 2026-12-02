@@ -18,11 +18,28 @@ todas las lineas que quiero repetir
 alguna linea que detenga en algun momento el bucle
 }while(condicion)
 */
-let vueltas = 1
-do{
- console.log(`Intento N: ${vueltas}`)
- vueltas++   //vueltas = vueltas + 1   
-}while(vueltas <= 5)
+// let vueltas = 1
+// do{
+//  console.log(`Intento N: ${vueltas}`)
+//  vueltas++   //vueltas = vueltas + 1   
+// }while(vueltas <= 5)
+
+// Estructura for
+
+/*
+    for(inicializo una variable ; condicion logica ; incremento/decremento la variable){
+        todas las lineas que quiero repetir
+    }
+*/
+
+// for(let bateria = 100; bateria >= 0 ; bateria--){
+//     console.log(`Bateria al: ${bateria}%`)
+// }
+
+
+for(let bateria = 100; bateria >= 0 ; bateria = bateria -10){
+    console.log(`Bateria al: ${bateria}%`)
+}
 
 
 
