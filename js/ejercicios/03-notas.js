@@ -13,3 +13,6 @@ const nota = parseInt(prompt('Ingresa la nota del 1 al 10'))
 // const mensaje = (nota >=6) ? 'Aprobado ✅' :'Desaprobado ❌'
 
 console.log( (nota >=6) ? 'Aprobado ✅' :'Desaprobado ❌')
+
+ricardo
+eliseo
