@@ -37,11 +37,17 @@ alguna linea que detenga en algun momento el bucle
 // }
 
 
-for(let bateria = 100; bateria >= 0 ; bateria = bateria -10){
-    console.log(`Bateria al: ${bateria}%`)
+// for(let bateria = 100; bateria >= 0 ; bateria = bateria -10){
+//     console.log(`Bateria al: ${bateria}%`)
+// }
+
+
+// const prueba = confirm('¿quieres realizar otra operación?')
+// console.log(prueba)
+
+while(confirm('¿quieres realizar otra operación?')){
+    console.log('Prueba de confirm')
 }
-
-
 
 
 
