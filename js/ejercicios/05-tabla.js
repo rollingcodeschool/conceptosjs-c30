@@ -2,11 +2,13 @@
 
 const filas = parseInt(prompt('Ingresa una cantidad de filas'))
 const columnas = parseInt(prompt('Ingresa una cantidad de columnas'))
+let celdas = filas * columnas
 
 for(let indiceFilas = 1; indiceFilas <= filas; indiceFilas++){
     let textoFilas = ''
     for(let indiceColumnas = 1; indiceColumnas <= columnas; indiceColumnas++){
-        textoFilas = indiceColumnas + '\t'  
+        textoFilas += celdas + '\t'  
+        celdas--
     }
     console.log(`${textoFilas}`)
 }
