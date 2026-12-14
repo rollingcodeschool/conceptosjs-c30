@@ -33,6 +33,7 @@ saludarPersona('Francisco')
 const numero1 = Number(prompt('Ingresa un número'))
 const numero2 = Number(prompt('Ingresa un segundo número'))
 
-const respuesta = sumar(numero1, numero2)
+// const respuesta = sumar(numero1, numero2)
 
-console.log(`El resultado de la suma de ${numero1} + ${numero2} es: ${respuesta}`)
+// console.log(`El resultado de la suma de ${numero1} + ${numero2} es: ${respuesta}`)
+console.log(`El resultado de la suma de ${numero1} + ${numero2} es: ${sumar(numero1, numero2)}`)
