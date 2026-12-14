@@ -13,11 +13,13 @@ function saludarPersona(nombrePersona, edad = 21){
 }
 
 //funciones que retornan un valor
-function sumar(num1,num2){
-    const resultado = num1 + num2
-    return resultado
-}
+// function sumar(num1,num2){
+//     const resultado = num1 + num2
+//     return resultado
+// }
 
+// arrow functions o funciones en forma de flecha
+const sumar = (num1,num2) => num1 + num2
 
 const prueba = 'prueba de ambito'
 // invocar o llamar a una funcion
