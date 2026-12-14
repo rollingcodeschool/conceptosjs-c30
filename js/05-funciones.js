@@ -12,6 +12,12 @@ function saludarPersona(nombrePersona, edad = 21){
     console.log(`Bienvenido, ${nombrePersona} de ${edad} años.`)
 }
 
+//funciones que retornan un valor
+function sumar(num1,num2){
+    const resultado = num1 + num2
+    return resultado
+}
+
 
 const prueba = 'prueba de ambito'
 // invocar o llamar a una funcion
@@ -24,4 +30,9 @@ saludarPersona(nombre, edad)
 saludarPersona('Lucas',21)
 saludarPersona('Francisco')
 
+const numero1 = Number(prompt('Ingresa un número'))
+const numero2 = Number(prompt('Ingresa un segundo número'))
 
+const respuesta = sumar(numero1, numero2)
+
+console.log(`El resultado de la suma de ${numero1} + ${numero2} es: ${respuesta}`)
