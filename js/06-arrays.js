@@ -75,7 +75,24 @@ mostrarPeliculas('Eliminamos un elemento del medio del array')
 peliculas[5] = "Dune: Part Three"
 mostrarPeliculas('Modificamos el quinto elemento del array')
 
+peliculas.splice(9,1) //borro el elemnto 2026
+console.log(peliculas)
+const peliBuscada = prompt('Ingresa la peli que queres ver').toLowerCase()
+
+// buscar en el array una peli
+const peliEncontrada = peliculas.find((peli)=> peli.toLowerCase() === peliBuscada)
+
+console.log(peliEncontrada)
+if(peliEncontrada){
+    alert('La peli esta lista para ver')
+}else{
+    alert('No tenemos esa peli')
+}
+
+
 //mostrar en el documento HTML la lista
 pantalla.innerHTML = textoHTML;
+
+
 
 
