@@ -1,10 +1,21 @@
+const mostrarPeliculas = (titulo) => {
+  textoHTML += `<h2 class="my-4">${titulo} - ${peliculas.length}</h2>`;
+
+  //generamos una lista y mostramos todo el array
+  textoHTML += `<ul class="list-group">`;
+  for (let i = 0; i < peliculas.length; i++) {
+    textoHTML += `<li class="list-group-item">${peliculas[i]}</li>`;
+  }
+  textoHTML += `</ul>`;
+};
+
 //tipo de dato object, tiene propiedades y metodos.
 
 //declarar un array vacio
 const colores = [];
 
 //array con datos
-// "Avengers: Doomsday",  "Minions & Monsters",  "Michael",   "Dune: Part Three",
+
 const peliculas = [
   "Spider-Man: Brand New Day",
   "The Odyssey",
@@ -35,19 +46,36 @@ console.log(colores);
 console.log(peliculas);
 console.log(peliculas.length);
 
-const pantalla = document.getElementById('pantalla')
-let textoHTML =''
-textoHTML = '<h1>Array de peliculas</h1>'
+const pantalla = document.getElementById("pantalla");
+let textoHTML = "";
+textoHTML = "<h1>Array de peliculas</h1>";
 // textoHTML += peliculas //❌ esta forma no es la usual para mostrar el array en pantalla
+mostrarPeliculas('Peliculas iniciales')
+//agregar elementos al array
 
-//generamos una lista y mostramos todo el array
-textoHTML+= `<ul class="list-group">`
- for(let i=0; i< peliculas.length; i++){
-     textoHTML+= `<li class="list-group-item">${ peliculas[i] }</li>`
- }
-textoHTML+= `</ul>`
+peliculas.unshift("Avengers: Doomsday")
+mostrarPeliculas('agregar un elemento al inicio del array')
 
+peliculas.push("Minions & Monsters")
+mostrarPeliculas('agregar un elemento al final del array')
 
+peliculas.splice(4,0, "Michael")
+mostrarPeliculas('agregar un elemento en medio del array')
+
+peliculas.shift()
+mostrarPeliculas('Eliminamos un elemento del principio del array')
+peliculas.pop()
+mostrarPeliculas('Eliminamos un elemento del final del array')
+
+peliculas.splice(4,1)
+// peliculas.splice(4,3) // desde la posicion 4 borra 3 elementos
+// peliculas.splice(6) //borra todos los elementos desde la posicion 6
+mostrarPeliculas('Eliminamos un elemento del medio del array')
+
+peliculas[5] = "Dune: Part Three"
+mostrarPeliculas('Modificamos el quinto elemento del array')
 
 //mostrar en el documento HTML la lista
-pantalla.innerHTML = textoHTML
+pantalla.innerHTML = textoHTML;
+
+
