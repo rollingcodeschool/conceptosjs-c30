@@ -9,6 +9,7 @@ const codigo = 123
 const pelicula ={
     //propiedades=> clave: valor
     nombre: 'Avengers: Doomsday',
+    //codigo,
     codigo: codigo,
     fecha: '17 de diciembre de 2026',
     estado: true,
